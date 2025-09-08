@@ -1,0 +1,1 @@
+인공지능 (AI: Aritificial Intelligence)
